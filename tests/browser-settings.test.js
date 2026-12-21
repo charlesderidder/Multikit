@@ -86,6 +86,7 @@ test('browser settings protect configuration and keep Flow routes separate', asy
   assert.match(html, /showPanel\(virtualPanel, virtualTab\)/);
   assert.match(html, /widget-images\/active-timers\.png/);
   assert.match(html, /settings\.widgets\.calendarStats\.title/);
+  assert.match(html, /settings\.ical\.widgetTitle/);
   const widgetImage = await fetch(`${base + prefix}/widget-images/active-timers.png`, { headers: { Authorization: auth('correct horse battery') } });
   assert.equal(widgetImage.status, 200);
   assert.match(widgetImage.headers.get('content-type'), /image\/png/);
