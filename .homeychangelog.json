@@ -1,4 +1,9 @@
 {
+  "1.0.3": {
+    "en": "Added the upcoming calendar events widget to the dashboard widget overview in browser settings.",
+    "nl": "De widget voor aankomende agenda-afspraken is toegevoegd aan het widgetoverzicht in de browserinstellingen.",
+    "de": "Das Widget für bevorstehende Kalenderereignisse wurde der Widget-Übersicht in den Browsereinstellungen hinzugefügt."
+  },
   "1.0.2": {
     "en": "Added query-parameter support to the Local API request trigger. Query parameters are now available to flows as a JSON tag; authentication tokens are omitted.",
     "nl": "Queryparameters van inkomende Local API-verzoeken zijn nu beschikbaar als JSON-flowtag; authenticatietokens worden niet meegestuurd.",
